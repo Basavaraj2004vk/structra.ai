@@ -1,9 +1,13 @@
+> **Project context:** This is a fork of the collaborative project [Anish3711/structra.ai](https://github.com/Anish3711/structra.ai). See the upstream repository and commit history for credits. Individual contributions are not specified here.
+> **Scope:** Treat outputs as exploratory planning aids, not professional construction drawings or a substitute for qualified review. The setup and features below have not been independently tested in this fork.
+> **Setup note:** `backend/requirements.txt` is not present on the current branch; Python dependencies are listed in `pyproject.toml`. The installation steps below need validation.
+
 Project live link: 
 https://6572a28d-4736-4436-850a-d0286163a808-00-2r1q9n8nizili.pike.replit.dev/
 
 # Structura.ai - AI-Powered Construction Planning
 
-Structura.ai is a full-stack web application for AI-powered construction planning. It generates cost estimates, timelines, material lists, worker allocation, and architectural blueprints using advanced AI analysis. It functions as a full-fledged automated AutoCAD through AI, specifically tailored for the Indian construction context.
+Structura.ai is a full-stack prototype for exploring construction planning. The original documentation describes estimates, schedules, material lists and visualizations for an Indian construction context. Outputs require independent review.
 
 ## Features
 - **4-Step Wizard Planner**: Project Details → Configuration → Results → Blueprint & AI Analysis.
@@ -11,7 +15,7 @@ Structura.ai is a full-stack web application for AI-powered construction plannin
 - **Utility Configuration**: Electrical, plumbing, water tanks, and supply.
 - **Flat Configuration**: Customizable flats per floor, bedrooms, bathrooms, balconies, etc.
 - **Amenities**: Support for pools, gyms, parking, and lifts.
-- **AI-Generated Blueprints**: Professional architectural layouts with corridors, stairs, and plumbing alignment.
+- **AI-assisted layouts**: Experimental layouts including corridors, stairs and plumbing alignment.
 - **3D Visualization**: Interactive wireframe rendering with wall segments and floor slabs.
 - **Detailed Costing**: Material/labour/overhead breakdown in INR with Indian market rates.
 - **Construction Schedule**: 9-phase timeline with week-by-week allocation.
